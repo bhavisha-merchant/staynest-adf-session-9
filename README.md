@@ -16,8 +16,6 @@ The objective is to automate the movement of source data from the Raw layer to t
 
 ## Source Datasets
 
-The project uses three datasets:
-
 - Bookings
 - Customers
 - Hotels
@@ -49,31 +47,36 @@ ADLS Gen2 – Bronze Layer
 1. Created an Azure Resource Group.
 2. Configured an Azure Storage Account with Hierarchical Namespace enabled.
 3. Created Raw and Bronze folders.
-4. Uploaded the source CSV files to the Raw folder.
+4. Uploaded source CSV files to the Raw folder.
 5. Created an Azure Data Factory instance.
 6. Configured the ADLS Gen2 linked service.
-7. Configured data ingestion pipelines.
-8. Executed and validated both pipelines.
+7. Developed data ingestion pipelines.
+8. Successfully executed and validated both pipelines.
 
 ## Pipeline Execution and Validation
 
-Both Azure Data Factory pipelines were executed successfully.
+Both Azure Data Factory pipelines were executed successfully. The execution results were verified, demonstrating the successful implementation of the automated data ingestion workflow.
 
-The pipeline execution results were verified, demonstrating the successful implementation of the automated data ingestion workflow.
+## Repository Contents
+
+- Azure Data Factory configuration files
+- ARM templates
+- Project implementation screenshots
+- README documentation
 
 ## Screenshots
 
-The `screenshots` folder contains visual documentation of the project implementation, Azure resource configuration, and successful pipeline execution.
+The screenshots are available in the root directory of this repository and provide visual evidence of the Azure resource configuration, pipeline implementation, and successful pipeline execution.
 
 ## Key Learning Outcomes
 
-- Azure cloud resource configuration.
-- Azure Data Lake Storage Gen2.
-- Linked services and storage connectivity.
-- Azure Data Factory pipeline development.
-- Automated data ingestion.
-- Raw and Bronze layer architecture.
-- Pipeline execution, monitoring, and validation.
+- Azure cloud resource configuration
+- Azure Data Lake Storage Gen2
+- Linked services and storage connectivity
+- Azure Data Factory pipeline development
+- Automated data ingestion
+- Raw and Bronze layer architecture
+- Pipeline execution, monitoring, and validation
 
 ## Project Status
 
